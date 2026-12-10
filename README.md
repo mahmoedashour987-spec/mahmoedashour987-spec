@@ -4,7 +4,7 @@ Computer Science student at Zagazig University (expected 2028). I build web apps
 
 ## What I'm building
 
-- **هدوء (Hudoo)** — a Quran app with an offline Mushaf, tafsir, search, prayer times and adhan notifications. [Live site](https://hdo2.vercel.app/)
+- **Hudoo (هدوء)** — a Quran app with an offline Mushaf, tafsir, search, prayer times and adhan notifications. [Live site](https://hdo2.vercel.app/)
 
 ## Skills
 
