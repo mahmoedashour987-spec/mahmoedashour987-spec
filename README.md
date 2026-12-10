@@ -1,16 +1,19 @@
 # Mahmoud Ashour
 
-👨‍💻 أنا محمود عاشور، مبرمج ويب متخصص في **HTML, CSS, JavaScript**، مع خبرة إضافية في **C++**. 🎯 شغوف ببناء مواقع وتطبيقات سريعة، متجاوبة، وسهلة الاستخدام.
+👨‍💻 Web developer working in **HTML, CSS and JavaScript**, with **C++** as well. 🎯 I build fast, responsive, easy-to-use websites and apps.
 
-Computer Science student at Zagazig University (expected 2028).
-
-## What I'm building
-
-- **Hudoo (هدوء)** — a Quran app with an offline Mushaf, tafsir, search, prayer times and adhan notifications. [Live site](https://hdo2.vercel.app/)
+Computer Science student at Zagazig University, expected 2028.
 
 ## Skills
 
-HTML · CSS · JavaScript · C++ · SQL · CCNA: Enterprise Networking, Security, and Automation
+- **Web & languages:** HTML · CSS · JavaScript · C++ · SQL
+- **Networking:** CCNA: Enterprise Networking, Security, and Automation
+
+## What I'm building
+
+**Hudoo (هدوء)** — a Quran app with an offline Mushaf, tafsir, search, prayer times and adhan notifications. Built as a PWA and packaged for Android.
+
+[Live site](https://hdo2.vercel.app/) · [Source code](https://github.com/mahmoedashour987-spec/hudoo)
 
 ## Reach me
 
