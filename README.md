@@ -1,6 +1,8 @@
 # Mahmoud Ashour
 
-Computer Science student at Zagazig University (expected 2028). I build web apps and small Android apps.
+👨‍💻 أنا محمود عاشور، مبرمج ويب متخصص في **HTML, CSS, JavaScript**، مع خبرة إضافية في **C++**. 🎯 شغوف ببناء مواقع وتطبيقات سريعة، متجاوبة، وسهلة الاستخدام.
+
+Computer Science student at Zagazig University (expected 2028).
 
 ## What I'm building
 
@@ -8,7 +10,7 @@ Computer Science student at Zagazig University (expected 2028). I build web apps
 
 ## Skills
 
-HTML · CSS · JavaScript · SQL · CCNA: Enterprise Networking, Security, and Automation
+HTML · CSS · JavaScript · C++ · SQL · CCNA: Enterprise Networking, Security, and Automation
 
 ## Reach me
 
