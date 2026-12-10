@@ -7,7 +7,8 @@ Computer Science student at Zagazig University, expected 2028.
 ## Skills
 
 - **Web & languages:** HTML · CSS · JavaScript · C++ · SQL
-- **Networking:** CCNA: Enterprise Networking, Security, and Automation
+- **Networking:** CCNA coursework completed (Enterprise Networking, Security, and Automation)
+- **Soft skills:** Teamwork · Communication · Problem solving · Fast learning
 
 ## What I'm building
 
